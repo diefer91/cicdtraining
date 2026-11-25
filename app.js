@@ -16,7 +16,7 @@ const httpRequestsTotal = new client.Counter({
   registers: [register]
 })
 
-// Histograma de latencia
+// Histograma de latenciaaaa
 const httpRequestDuration = new client.Histogram({
   name: 'http_request_duration_ms',
   help: 'Duración de requests HTTP en ms',
