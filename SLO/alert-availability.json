@@ -19,5 +19,7 @@
   },
   "combiner": "OR",
   "enabled": true,
-  "notificationChannels": []
+  "notificationChannels": [
+    "projects/cicddiego/notificationChannels/16609452075218024921"
+  ]
 }

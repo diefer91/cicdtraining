@@ -1,0 +1,8 @@
+{
+  "displayName": "DevOps Team Email",
+  "type": "email",
+  "enabled": true,
+  "labels": {
+    "email_address": "diefer_91@hotmail.com"
+  }
+}
