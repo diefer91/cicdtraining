@@ -52,7 +52,7 @@ app.use((req, res, next) => {
 
 // ─── ENDPOINTS ─────────────────────────────────────────────────────
 
-// Health checkkkkk
+// Health checkkkkkkkkkk
 app.get('/', (req, res) => {
   res.json({
     status: 'ok',
