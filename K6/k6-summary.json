@@ -1,0 +1,163 @@
+{
+    "metrics": {
+        "http_req_tls_handshaking": {
+            "med": 0,
+            "max": 1343.745,
+            "p(90)": 0,
+            "p(95)": 0,
+            "avg": 2.015502514167133,
+            "min": 0
+        },
+        "data_received": {
+            "count": 7778984,
+            "rate": 28622.49206855647
+        },
+        "http_req_duration": {
+            "avg": 429.7372243594861,
+            "min": 0,
+            "med": 508.8795,
+            "max": 3454.559,
+            "p(90)": 580.3149,
+            "p(95)": 679.1697499999999,
+            "thresholds": {
+                "p(95)<500": true
+            }
+        },
+        "http_reqs": {
+            "count": 25058,
+            "rate": 92.20001047101883
+        },
+        "http_req_receiving": {
+            "p(95)": 3.595,
+            "avg": 4.155646180860415,
+            "min": 0,
+            "med": 0.095,
+            "max": 2396.445,
+            "p(90)": 2.436
+        },
+        "error_rate": {
+            "passes": 3,
+            "fails": 25055,
+            "thresholds": {
+                "rate<0.005": false
+            },
+            "value": 0.00011972224439300822
+        },
+        "iterations": {
+            "count": 11942,
+            "rate": 43.940159830988385
+        },
+        "http_req_failed": {
+            "passes": 1177,
+            "fails": 23881,
+            "thresholds": {
+                "rate<0.005": true
+            },
+            "value": 0.04697102721685689
+        },
+        "latency_ms": {
+            "p(90)": 583.1586,
+            "p(95)": 684.2326,
+            "avg": 437.0614824150069,
+            "min": 0,
+            "med": 534.0435,
+            "max": 3454.559
+        },
+        "http_req_sending": {
+            "avg": 0.10916158512251624,
+            "min": 0,
+            "med": 0.085,
+            "max": 7.18,
+            "p(90)": 0.208,
+            "p(95)": 0.243
+        },
+        "vus": {
+            "value": 4,
+            "min": 2,
+            "max": 200
+        },
+        "http_req_connecting": {
+            "avg": 1.3236959054992417,
+            "min": 0,
+            "med": 0,
+            "max": 1135.604,
+            "p(90)": 0,
+            "p(95)": 0
+        },
+        "checks": {
+            "passes": 25055,
+            "fails": 3,
+            "value": 0.999880277755607
+        },
+        "data_sent": {
+            "rate": 8311.559767460962,
+            "count": 2258905
+        },
+        "iteration_duration": {
+            "max": 14526.599333,
+            "p(90)": 3131.5085246999997,
+            "p(95)": 3385.5231673,
+            "avg": 2912.975698114389,
+            "min": 2757.44425,
+            "med": 2810.346958
+        },
+        "http_req_duration{expected_response:true}": {
+            "p(95)": 684.238,
+            "avg": 437.1163873372147,
+            "min": 223.662,
+            "med": 534.068,
+            "max": 3454.559,
+            "p(90)": 583.17
+        },
+        "http_req_blocked": {
+            "avg": 3.3172503392147914,
+            "min": 0,
+            "med": 0.001,
+            "max": 1447.112,
+            "p(90)": 0.001,
+            "p(95)": 0.001
+        },
+        "http_req_waiting": {
+            "avg": 425.4724165935016,
+            "min": 0,
+            "med": 495.1025,
+            "max": 3454.412,
+            "p(90)": 577.1566,
+            "p(95)": 666.222
+        },
+        "vus_max": {
+            "value": 200,
+            "min": 200,
+            "max": 200
+        }
+    },
+    "root_group": {
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {},
+        "checks": {
+            "work 200": {
+                "path": "::work 200",
+                "id": "80072af08129124702e2235439cb2fc4",
+                "passes": 11939,
+                "fails": 3,
+                "name": "work 200"
+            },
+            "work slow 200": {
+                "fails": 0,
+                "name": "work slow 200",
+                "path": "::work slow 200",
+                "id": "adc01ec165f34d2362d594b512b97cc5",
+                "passes": 11942
+            },
+            "error 500": {
+                "fails": 0,
+                "name": "error 500",
+                "path": "::error 500",
+                "id": "50dc456fa7d1d05037e610533498d079",
+                "passes": 1174
+            }
+        },
+        "name": "",
+        "path": ""
+    }
+}
