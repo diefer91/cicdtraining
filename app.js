@@ -16,7 +16,7 @@ const httpRequestsTotal = new client.Counter({
   registers: [register]
 })
 
-// Histograma de latenciaaaa
+// Histograma de latencia
 const httpRequestDuration = new client.Histogram({
   name: 'http_request_duration_ms',
   help: 'Duración de requests HTTP en ms',
@@ -56,7 +56,7 @@ app.use((req, res, next) => {
 app.get('/', (req, res) => {
   res.json({
     status: 'ok',
-    message: 'heloooooo',
+    message: 'hello you',
     service: 'cicdtraining',
     version: process.env.K_REVISION || 'local',
     timestamp: new Date().toISOString()
